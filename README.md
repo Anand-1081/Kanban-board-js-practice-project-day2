@@ -5,7 +5,6 @@ A simple and responsive **Kanban Board** built using **HTML, CSS, and JavaScript
 ## 🚀 Features
 
 - ➕ Add new tasks
-- ✏️ Edit existing tasks
 - 🗑️ Delete tasks
 - 📦 Drag and drop tasks between columns
 - 📱 Responsive design
